@@ -31,7 +31,7 @@ Hai giá trên cao gấp 4,7 và 9,5 lần giá 5.500đ của bài này. Không 
 - **Containment tụt:** ta vẫn tốn tiền mô hình cho cuộc hỏng mà không thu được. Đây là biến sống còn ở Trạm 3.
 - **Trung tâm quá ít tin nhắn:** hạ tầng 1.200.000đ/tháng là cố định, nên dưới 1.804 cuộc/tháng thì biên rơi dưới 60% (tab `price`, G21). Không nhận trung tâm dưới 1.804 cuộc/tháng trong 90 ngày đầu.
 
-**Khi tranh chấp:** hóa đơn kèm danh sách hội thoại đã tính; trung tâm gạch cuộc nào không đúng định nghĩa trong 7 ngày thì cuộc đó không tính tiền.
+**Khi tranh chấp:** hóa đơn kèm danh sách hội thoại đã tính; trung tâm gạch cuộc nào không đúng định nghĩa, trả lời sai hoặc phụ huynh bỏ dở vì chưa được giải đáp trong 7 ngày thì cuộc đó không tính tiền.
 
 ## Nếu chọn hybrid
 

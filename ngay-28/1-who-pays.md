@@ -46,4 +46,4 @@ Cho câu đã chọn.
 |---|---|
 | Khách có coi đó là giá trị không (không phải "một lần gọi API")? | Có. Đó là một cuộc tư vấn mà tư vấn viên của trung tâm không phải đụng tay, đúng việc họ đang trả lương |
 | Đếm tự động được không? Đếm bằng gì? | Được. Log hội thoại trên Zalo OA và fanpage: thời điểm tin cuối của trợ lý, có tin mới của phụ huynh trong 24 giờ không, có cờ chuyển người hoặc tin của tư vấn viên không. Một hội thoại chỉ đếm một lần |
-| Viết thành câu chặt được không? | Được, câu trên. Kẽ hở: phụ huynh im lặng vì bực cũng bị đếm là xong, nên QA đọc lại 5% (150 cuộc/tháng); cuộc nào đọc thấy trả lời sai thì gạch khỏi hóa đơn |
+| Viết thành câu chặt được không? | Được, câu trên. Kẽ hở: phụ huynh im lặng vì bực cũng bị đếm là xong, nên QA đọc lại 5% (150 cuộc/tháng); cuộc nào trả lời sai hoặc phụ huynh bỏ dở vì chưa được giải đáp thì gạch khỏi hóa đơn, và trung tâm cũng được tự gạch trong 7 ngày |

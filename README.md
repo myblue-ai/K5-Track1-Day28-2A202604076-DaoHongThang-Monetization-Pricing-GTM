@@ -115,9 +115,12 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: bạn cùng lớp
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có, trả lời được cả 3 câu và hỏi lại 2 câu
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Phụ huynh không hỏi lại trong 24 giờ vì bỏ cuộc hoặc không hài lòng thì AI vẫn được tính tiền à? | Ô 2, Value metric: nói thẳng là cuộc đó vẫn có thể bị đếm, và thêm cách xử lý: đọc lại 5%, trung tâm được gạch cuộc sai hoặc bỏ dở trong 7 ngày |
+| Mức trần 6.000đ dựa trên cơ sở nào? Tại sao khách sẵn sàng trả cho AI gần bằng chi phí thuê nhân sự? | Ô 2, Trần: ghi rõ phép tính 70% × 18 triệu ÷ 2.100 cuộc. Thêm dòng "Vì sao khách chịu trả": tổng 16,95 triệu, chỉ rẻ hơn lương 1,05 triệu, lợi chính là tin được trả lời ngay |
+
+Bạn đọc không hỏi nhưng trả lời lệch ở câu 3: lý do chọn kênh không nhắc chi phí bán hàng, và hiểu là lúc 21h30 nhân viên đã hết ca. Đã sửa ô 3: ghi lý do chọn Sales-led bằng số (25 triệu so với 41,58 triệu) và bỏ cụm "chưa ai trả lời".

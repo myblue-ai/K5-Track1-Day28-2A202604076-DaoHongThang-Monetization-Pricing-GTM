@@ -12,4 +12,5 @@
 | Chọn kênh (docs/06) | Partner-led qua EduManager, vì 444 USD/tháng nằm trong vùng chết và họ có 1.200 trung tâm | Từ chối | Nháp tab channel G8–G11: hoa hồng 12 tháng 41,58 triệu, gấp 1,7 lần chi phí tự bán; ngưỡng containment lên 82,8% trong khi mới có 70% |
 | Chọn kênh (docs/06) | Vùng chết nghĩa là sales-led không khả thi | Một phần | Mốc 50–1.000 USD là kinh nghiệm, phép tính riêng ra hoàn vốn 3,2 tháng. Nhận phần cảnh báo: thêm hợp đồng tối thiểu 6 tháng |
 | Bộ bằng chứng (docs/07) | Dùng kết quả eval Day 21 (24/24 ca) và dashboard Day 27 làm bằng chứng "Đã có" | Từ chối | Hai bài đó đo sản phẩm khác (đặt vé nhà xe, Keeply). Ghi "Chưa có" kèm người làm và deadline |
+| Sửa sau test người lạ (docs/08) | Từ 2 câu bạn cùng lớp hỏi lại, AI soạn câu sửa trên ONE-PAGER và điền README mục 2 | Chấp nhận | Câu hỏi là của người đọc, AI chỉ soạn phần sửa. Các số thêm vào (16,95; 1,05; 41,58 triệu) lấy từ tab price, cost và channel |
 | Công thức Excel | Ghi công thức vào ô xanh dương qua Excel | Chấp nhận | Lần ghi đầu bị lỗi nên bỏ, làm lại từ file gốc. Sau đó mọi ô tự kiểm báo Đạt; tính tay lại chi phí AI 0,0258 USD và ngưỡng 57,9% đều khớp |
