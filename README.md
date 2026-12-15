@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Đào Hồng Thắng
+- Mã học viên: 2A202604076
+- Lớp: AI20K · K5 · Track 1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh trả từ túi lương ca tối (đang chi 18 triệu/tháng), 5.500đ cho mỗi cuộc tư vấn trợ lý tự xử lý xong, cuộc phải chuyển người thì không tính tiền.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có, mỗi cuộc xong tốn 1.821đ và bán 5.500đ nên biên lãi gộp 66,9%, giữ được trên 60% chừng nào trợ lý còn tự xử lý xong ít nhất 57,9% số cuộc (hiện 70%).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Tự đi bán cho 9 trung tâm trong 90 ngày, 25 triệu mỗi nơi và hoàn vốn sau 3,2 tháng; họ tin vì trợ lý chỉ trả lời theo bảng họ duyệt, cuộc sai không tính tiền và tin nhắn gốc luôn nằm trong Zalo OA của họ.
 
 | Phần | Ở đâu |
 |---|---|
