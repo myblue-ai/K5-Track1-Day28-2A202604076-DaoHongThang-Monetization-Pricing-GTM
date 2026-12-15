@@ -120,7 +120,7 @@ flowchart LR
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| Phụ huynh không hỏi lại trong 24 giờ vì bỏ cuộc hoặc không hài lòng thì AI vẫn được tính tiền à? | Ô 2, Value metric: nói thẳng là cuộc đó vẫn có thể bị đếm, và thêm cách xử lý: đọc lại 5%, trung tâm được gạch cuộc sai hoặc bỏ dở trong 7 ngày |
-| Mức trần 6.000đ dựa trên cơ sở nào? Tại sao khách sẵn sàng trả cho AI gần bằng chi phí thuê nhân sự? | Ô 2, Trần: ghi rõ phép tính 70% × 18 triệu ÷ 2.100 cuộc. Thêm dòng "Vì sao khách chịu trả": tổng 16,95 triệu, chỉ rẻ hơn lương 1,05 triệu, lợi chính là tin được trả lời ngay |
+| Phụ huynh không hỏi lại trong 24 giờ vì bỏ cuộc hoặc không hài lòng thì AI vẫn được tính tiền à? | Đúng là trang cũ lờ chỗ này đi. Giờ ô 2 nói thẳng: cuộc đó vẫn có thể bị đếm, nên bên mình đọc lại 5%, và trung tâm được gạch những cuộc sai hoặc bỏ dở trong 7 ngày |
+| Mức trần 6.000đ dựa trên cơ sở nào? Tại sao khách sẵn sàng trả cho AI gần bằng chi phí thuê nhân sự? | Trang cũ chỉ ghi "70% lương cũ" nên khó hiểu. Giờ có cả phép tính: 70% của 18 triệu, chia 2.100 cuộc. Thêm dòng "Vì sao khách chịu trả": tính hết thì chỉ rẻ hơn thuê người 1,05 triệu, cái khách được nhiều hơn là tin nhắn có người trả lời ngay |
 
-Bạn đọc không hỏi nhưng trả lời lệch ở câu 3: lý do chọn kênh không nhắc chi phí bán hàng, và hiểu là lúc 21h30 nhân viên đã hết ca. Đã sửa ô 3: ghi lý do chọn Sales-led bằng số (25 triệu so với 41,58 triệu) và bỏ cụm "chưa ai trả lời".
+Có hai chỗ bạn ấy không hỏi nhưng hiểu chưa đúng ý. Bạn ấy nghĩ 21h30 nhân viên đã hết ca, trong khi trung tâm có 2 người trực tối, nên ô 3 giờ chỉ viết là tin nằm chờ. Bạn ấy cũng không nhắc đến tiền khi nói vì sao chọn kênh, nên ô 3 ghi luôn: tự bán tốn 25 triệu mỗi khách, chia cho đối tác tốn 41,58 triệu một năm.
